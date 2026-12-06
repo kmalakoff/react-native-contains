@@ -48,7 +48,7 @@
   },
   "devDependencies": {
     "@types/mocha": "*",
-    "@types/node": "*",
+    "@types/node": "^16",
     "@types/react": "*",
     "@types/react-dom": "*",
     "@web/dev-server-import-maps": "^0.3.0",
@@ -58,7 +58,7 @@
     "react": "*",
     "react-dom": "*",
     "react-native": "*",
-    "tar": "^7.4.3",
+    "tar": "^8.1.3",
     "ts-dev-stack": "*",
     "tsds-config": "*",
     "tsds-web-test-runner": "*"
