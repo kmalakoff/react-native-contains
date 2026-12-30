@@ -5,8 +5,7 @@
     "outDir": "dist",
     "lib": ["es2015", "dom"],
     "jsx": "react",
-    "types": ["mocha", "node"],
-    "moduleResolution": "bundler"
+    "types": ["mocha", "node"]
   },
   "include": ["src", "test"],
   "exclude": ["node_modules", "dist", "test/data"]

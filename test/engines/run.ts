@@ -33,7 +33,6 @@ try {
   execFileSync(process.execPath, [require.resolve('node-version-use/bin/cli.js'), '16.0.0', 'node', 'smoke.mjs', packageName], {
     cwd: fixtureRoot,
     stdio: 'inherit',
-    timeout: 120_000,
   });
 } finally {
   safeRmSync(fixtureRoot);

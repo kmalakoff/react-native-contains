@@ -56,8 +56,8 @@ export function mount(container: Element, children?: React.ReactNode): MountedRo
 }
 
 export function unmount(root: MountedRoot | null): void | Promise<void> {
-  if (root)
-    act(() => {
-      root.unmount();
-    });
+  if (!root) return;
+  return act(() => {
+    root.unmount();
+  });
 }
